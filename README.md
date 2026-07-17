@@ -77,7 +77,7 @@
 <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kasnovitch&amp;layout=compact&amp;theme=radical&amp;hide_border=true&amp;bg_color=0d1117"/>
 
 <br>
-<img src="https://streak-stats.demolab.com/?user=kasnovitch&amp;theme=radical&amp;hide_border=true&amp;background=0d1117" alt="GitHub Streak"/>
+<img src="https://github-readme-streak-stats-eight.vercel.app/?user=kasnovitch&amp;theme=radical&amp;hide_border=true&amp;background=0d1117" alt="GitHub Streak"/>
 
 <br><br>
 <img src="https://github-profile-trophy.vercel.app/?username=kasnovitch&amp;theme=radical&amp;no-frame=true&amp;row=1&amp;column=6" alt="Trophies"/>
